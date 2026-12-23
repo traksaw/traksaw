@@ -36,4 +36,4 @@ In June, I gave a talk at [Microsoft's AI Community Conference](https://www.comm
 
 Open to Developer Relations, Developer Experience, or founding engineer roles at teams building tools people actually want to use — reach out if that's you. Or if you're in Philly and want to build with a community instead of alone, [come find PhilaCon Valley](https://philaconvalley.com).
 
-[LinkedIn](https://www.linkedin.com/in/waskar-m-paulino) · [Portfolio](https://waskarmiguelpaulino.netlify.app) · [Medium](https://medium.com/@waskar.paulino) · [X/Twitter](https://x.com/r_ksaw)
+[LinkedIn](https://www.linkedin.com/in/waskar-m-paulino) · [Portfolio](https://waskarpaulino.com) · [Medium](https://medium.com/@waskar.paulino) · [X/Twitter](https://x.com/r_ksaw)
